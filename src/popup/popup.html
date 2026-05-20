@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <div class="header">
+      <h1 id="status">Instagram Limiter</h1>
+      <button id="options-btn" title="Einstellungen">&#9881;</button>
+    </div>
+
+    <section class="big-stat">
+      <div class="label">Restzeit heute</div>
+      <div class="value" id="remaining">&mdash;</div>
+    </section>
+
+    <section class="small-stat">
+      <div>Genutzt: <span id="used">&mdash;</span></div>
+      <div>Override: <span id="overrides">&mdash;</span>&times;</div>
+    </section>
+
+    <section class="week">
+      <div class="label">Diese Woche</div>
+      <div class="bars" id="week-bars"></div>
+      <div class="bar-axis">
+        <span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
