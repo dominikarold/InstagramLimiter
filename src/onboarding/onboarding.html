@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Limiter — Setup</title>
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Willkommen</h1>
+    <p>Lege dein taegliches Instagram-Limit und ein Passwort fest. Das Passwort brauchst du, um nach Ablauf des Limits 10 Minuten zusaetzlich freizuschalten.</p>
+
+    <form id="setup-form">
+      <label>
+        Tageslimit in Minuten (1-480)
+        <input type="number" id="limit" min="1" max="480" required>
+      </label>
+
+      <label>
+        Passwort (min. 4 Zeichen)
+        <input type="password" id="password" minlength="4" required autocomplete="new-password">
+      </label>
+
+      <label>
+        Passwort wiederholen
+        <input type="password" id="password-confirm" minlength="4" required autocomplete="new-password">
+      </label>
+
+      <div id="error" class="error" aria-live="polite"></div>
+
+      <button type="submit">Setup abschliessen</button>
+    </form>
+  </main>
+  <script type="module" src="onboarding.js"></script>
+</body>
+</html>
