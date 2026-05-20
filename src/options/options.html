@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Limiter — Einstellungen</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Einstellungen</h1>
+
+    <section>
+      <h2>Tageslimit</h2>
+      <form id="limit-form">
+        <label>
+          Minuten pro Tag (1-480)
+          <input type="number" id="limit" min="1" max="480" required>
+        </label>
+        <button type="submit">Speichern</button>
+        <div id="limit-status" class="status"></div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Passwort aendern</h2>
+      <form id="password-form">
+        <label>
+          Aktuelles Passwort
+          <input type="password" id="current-password" required autocomplete="current-password">
+        </label>
+        <label>
+          Neues Passwort (min. 4 Zeichen)
+          <input type="password" id="new-password" minlength="4" required autocomplete="new-password">
+        </label>
+        <label>
+          Neues Passwort wiederholen
+          <input type="password" id="new-password-confirm" minlength="4" required autocomplete="new-password">
+        </label>
+        <button type="submit">Passwort aendern</button>
+        <div id="password-status" class="status"></div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Passwort vergessen</h2>
+      <p>Setze das Passwort zurueck. Du musst 5 Minuten warten, bevor du ein neues setzen kannst.</p>
+      <button id="reset-start-btn" type="button">Passwort-Reset starten</button>
+      <div id="reset-status" class="status"></div>
+    </section>
+
+    <section>
+      <h2>Alle Daten zuruecksetzen</h2>
+      <p>Loescht Einstellungen, Passwort und gesamte Nutzungs-Historie. Onboarding wird erneut gestartet.</p>
+      <button id="wipe-btn" type="button" class="danger">Alles loeschen</button>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
